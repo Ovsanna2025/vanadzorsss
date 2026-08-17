@@ -1,0 +1,6 @@
+body{background:#ddd;font-family:"DejaVu Sans",Arial,sans-serif}
+.page{width:210mm;min-height:297mm;margin:20px auto;background:#fff;padding:20mm;box-shadow:0 0 10px #999;box-sizing:border-box}
+.header{text-align:center}.coat{font-size:14px}.line{border-top:2px solid #000;margin:10px 0}
+.blue{color:#0a66c2}.meta{display:flex;justify-content:space-between;margin:20px 0}.title{text-align:center}
+.text{line-height:1.8;text-align:justify}.sign{display:flex;justify-content:space-between;align-items:flex-end;margin-top:80px}.qr{width:90px;height:90px;border:1px solid #000;display:flex;align-items:center;justify-content:center}
+footer{font-size:11px;margin-top:20px}
